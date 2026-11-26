@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "D:\\TechApp\\MessMealManagement\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\memberform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\memberform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,7 +31,7 @@
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\depositeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\mealsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|D:\\TechApp\\MessMealManagement\\messmealmanagement\\mealsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\mealsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -51,20 +67,8 @@
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\mealsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|D:\\TechApp\\MessMealManagement\\messmealmanagement\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\memberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\dashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -73,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|d:\\techapp\\messmealmanagement\\messmealmanagement\\memberform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5979F5AD-08DC-41E3-AAA2-BB1A2C4B3531}|MessMealManagement\\MessMealManagement.csproj|solutionrelative:messmealmanagement\\memberform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,60 +86,106 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MealsForm.cs [Design]",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\MealsForm.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.cs [Design]",
-              "RelativeToolTip": "MessMealManagement\\MealsForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T05:07:34.201Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DepositeForm.cs [Design]",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DepositeForm.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\DepositeForm.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DepositeForm.cs [Design]",
-              "RelativeToolTip": "MessMealManagement\\DepositeForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T05:00:58.931Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ReportForm.cs [Design]",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\ReportForm.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs [Design]",
-              "RelativeToolTip": "MessMealManagement\\ReportForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T05:07:59.859Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "ReportForm.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\ReportForm.cs",
               "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs",
               "RelativeToolTip": "MessMealManagement\\ReportForm.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAIBDwCoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-07T14:44:26.943Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\Program.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\Program.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\Program.cs",
+              "RelativeToolTip": "MessMealManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T18:14:02.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MemberForm.Designer.cs",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MemberForm.Designer.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\MemberForm.Designer.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MemberForm.Designer.cs",
+              "RelativeToolTip": "MessMealManagement\\MemberForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T15:10:03.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\MainForm.Designer.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.Designer.cs",
+              "RelativeToolTip": "MessMealManagement\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T04:56:26.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\DatabaseConnection.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DatabaseConnection.cs",
+              "RelativeToolTip": "MessMealManagement\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-05T14:40:06.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportForm.cs [Design]",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\ReportForm.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\ReportForm.cs [Design]",
+              "RelativeToolTip": "MessMealManagement\\ReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T05:07:59.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepositeForm.cs [Design]",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DepositeForm.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\DepositeForm.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DepositeForm.cs [Design]",
+              "RelativeToolTip": "MessMealManagement\\DepositeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T05:00:58.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MealsForm.cs [Design]",
+              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.cs",
+              "RelativeDocumentMoniker": "MessMealManagement\\MealsForm.cs",
+              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.cs [Design]",
+              "RelativeToolTip": "MessMealManagement\\MealsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T05:07:34.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "MarketForm.cs [Design]",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MarketForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MarketForm.cs",
@@ -150,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "DashboardForm.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DashboardForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\DashboardForm.cs",
@@ -163,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "MarketForm.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MarketForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MarketForm.cs",
@@ -175,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "MainForm.cs [Design]",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MainForm.cs",
@@ -186,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "MealsForm.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MealsForm.cs",
@@ -198,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Resources.resx",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "MessMealManagement\\Properties\\Resources.resx",
@@ -209,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "DashboardForm.cs [Design]",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DashboardForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\DashboardForm.cs",
@@ -220,7 +266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "MealsForm.Designer.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MealsForm.Designer.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MealsForm.Designer.cs",
@@ -228,24 +274,11 @@
               "RelativeToolTip": "MessMealManagement\\MealsForm.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T14:31:16.466Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-06T14:31:16.466Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "DatabaseConnection.cs",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DatabaseConnection.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\DatabaseConnection.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DatabaseConnection.cs",
-              "RelativeToolTip": "MessMealManagement\\DatabaseConnection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T14:40:06.994Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "MemberForm.cs [Design]",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MemberForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MemberForm.cs",
@@ -256,31 +289,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\Program.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\Program.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\Program.cs",
-              "RelativeToolTip": "MessMealManagement\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T18:14:02.015Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "MainForm.Designer.cs",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.Designer.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\MainForm.Designer.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.Designer.cs",
-              "RelativeToolTip": "MessMealManagement\\MainForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-06T04:56:26.855Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "DashboardForm.Designer.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\DashboardForm.Designer.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\DashboardForm.Designer.cs",
@@ -292,7 +301,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "MainForm.cs",
               "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MainForm.cs",
               "RelativeDocumentMoniker": "MessMealManagement\\MainForm.cs",
@@ -301,18 +310,6 @@
               "ViewState": "AgIAACcAAAAAAAAAAIA0wEEAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-05T18:09:49.358Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "MemberForm.Designer.cs",
-              "DocumentMoniker": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MemberForm.Designer.cs",
-              "RelativeDocumentMoniker": "MessMealManagement\\MemberForm.Designer.cs",
-              "ToolTip": "D:\\TechApp\\MessMealManagement\\MessMealManagement\\MemberForm.Designer.cs",
-              "RelativeToolTip": "MessMealManagement\\MemberForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMQAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-05T15:10:03.04Z"
             }
           ]
         }

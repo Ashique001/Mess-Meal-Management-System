@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MessMealManagement")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ccc836cb03b630895bddd847a5bcb11014b2995f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MessMealManagement")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MessMealManagement")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
